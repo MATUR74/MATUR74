@@ -1,6 +1,6 @@
 **English** | [Русский](README_RU.md)
 
-# Vadim R
+# Vad R
 
 **AI engineer / integrator.** I design and build applied AI systems: voice, RAG, edge.
 I take them to a working version under constraints — unreachable APIs, resource limits, closed environments.
