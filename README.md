@@ -2,8 +2,7 @@
 
 # Vad R
 
-**AI engineer / integrator.** I design and build applied AI systems: voice, RAG, edge.
-I take them to a working version under constraints — unreachable APIs, resource limits, closed environments.
+**AI Engineer / Integrator · Applied AI: voice, RAG, edge. Production-ready under constraints — offline, limited resources, closed envs. No low-code, no black boxes.
 
 ---
 
