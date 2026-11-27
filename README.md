@@ -2,9 +2,7 @@
 
 # Vad R
 
-AI Engineer & Integrator · Applied AI: voice, RAG, edge | Production-ready under constraints — offline, low-resource, closed envs | No low-code · No black boxes
-
----
+AI Engineer & Integrator. Applied AI — voice, RAG, edge — shipped to production under real constraints: offline, low-resource hardware, no external APIs.
 
 ## Projects
 
