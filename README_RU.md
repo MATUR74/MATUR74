@@ -9,6 +9,18 @@
 
 ## Проекты
 
+### [RAG-платформа с AI-агентом](https://github.com/MATUR74/rag-agent-platform) — корпоративная база знаний с честными отказами
+
+Python · FastAPI · PostgreSQL + pgvector · Redis Streams · LangGraph · Langfuse · MinIO
+
+Мультитенантный RAG по корпоративным документам. Права доступа и активная версия документа
+фильтруются в SQL до расчёта векторного расстояния, новая версия переключается blue/green, а балл
+реранкера решает, вызывать ли генеративную модель вообще: ниже порога сервис возвращает
+фиксированный отказ, а не выдуманный ответ. PII маскируется до вызова LLM, возвраты и заявки идут
+через подтверждение человеком, у каждого ответа есть трейс в Langfuse. Демо-стенд: 12 документов,
+3 роли, 25/25 вопросов приёмки, 0 утечек между ролями; Golden Set на 160 вопросов измеряет
+retrieval и отказы. 234 теста, CI на каждый пуш. MIT.
+
 ### [DevPulse](https://github.com/MATUR74/devpulse) — дашборд продуктивности разработки
 
 React · Cloudflare Workers · D1 · вебхуки GitHub и GitVerse · LLM + Composio
@@ -59,6 +71,7 @@ TLS. Контейнер: non-root, read-only файловая система, ca
 
 **AI / LLM:** LangGraph · RAG · Whisper · MCP · Langfuse · OpenAI-совместимые API  
 **Backend:** Python · FastAPI · Pydantic · REST/OpenAPI · SSE · вебхуки · SQL  
+**Данные:** PostgreSQL + pgvector · Redis Streams · S3/MinIO · Alembic  
 **Frontend:** React · Next.js · TypeScript · Tailwind · Chrome MV3  
 **Инфраструктура:** Cloudflare Workers · D1 · Docker · CI · Linux
 

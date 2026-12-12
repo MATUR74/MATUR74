@@ -6,6 +6,18 @@ AI Engineer & Integrator. Applied AI — voice, RAG, edge — shipped to product
 
 ## Projects
 
+### [RAG + AI agent platform](https://github.com/MATUR74/rag-agent-platform) — corporate knowledge base with honest refusals
+
+Python · FastAPI · PostgreSQL + pgvector · Redis Streams · LangGraph · Langfuse · MinIO
+
+Multi-tenant RAG over corporate documents. Access rules and the active document version are
+filtered in SQL before vector distance is computed, a new version is switched blue/green, and a
+reranker score decides whether the generative model is called at all — below the threshold the
+service returns a fixed refusal instead of inventing an answer. PII is masked before the LLM
+call, refunds and tickets go through human approval, every answer has a Langfuse trace.
+Demo stand with 12 documents and 3 roles: 25/25 acceptance questions, 0 cross-role leaks; a
+160-question Golden Set measures retrieval and refusals. 234 tests, CI on every push. MIT.
+
 ### [DevPulse](https://github.com/MATUR74/devpulse) — engineering productivity dashboard
 
 React · Cloudflare Workers · D1 · GitHub and GitVerse webhooks · LLM + Composio
@@ -55,6 +67,7 @@ Practices: SPEC-driven, contract tests, secret hygiene, LLM security, review of 
 
 **AI / LLM:** LangGraph · RAG · Whisper · MCP · Langfuse · OpenAI-compatible APIs  
 **Backend:** Python · FastAPI · Pydantic · REST/OpenAPI · SSE · webhooks · SQL  
+**Data:** PostgreSQL + pgvector · Redis Streams · S3/MinIO · Alembic  
 **Frontend:** React · Next.js · TypeScript · Tailwind · Chrome MV3  
 **Infrastructure:** Cloudflare Workers · D1 · Docker · CI · Linux
 
