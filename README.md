@@ -16,7 +16,8 @@ reranker score decides whether the generative model is called at all — below t
 service returns a fixed refusal instead of inventing an answer. PII is masked before the LLM
 call, refunds and tickets go through human approval, every answer has a Langfuse trace.
 Demo stand with 12 documents and 3 roles: 25/25 acceptance questions, 0 cross-role leaks; a
-160-question Golden Set measures retrieval and refusals. 234 tests, CI on every push. MIT.
+160-question Golden Set checks retrieval and refusals and passes 157, with the three misses
+listed in the report. 234 tests, CI on every push. MIT.
 
 ### [DevPulse](https://github.com/MATUR74/devpulse) — engineering productivity dashboard
 
