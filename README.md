@@ -21,6 +21,8 @@ Demo stand with 12 documents and 3 roles: 25/25 acceptance questions, 0 cross-ro
 160-question Golden Set checks retrieval and refusals and passes 157, with the three misses
 listed in the report. 253 tests, CI on every push. MIT.
 
+Measured numbers, the architecture on one page and the gaps that are still open: [Evidence page](https://matur74.github.io/rag-agent-platform/).
+
 ### [DevPulse](https://github.com/MATUR74/devpulse) — engineering productivity dashboard
 
 React · Cloudflare Workers · D1 · GitHub and GitVerse webhooks · LLM + Composio
