@@ -2,7 +2,9 @@
 
 # Vad R
 
-AI Engineer & Integrator. Applied AI — voice, RAG, edge — shipped to production under real constraints: offline, low-resource hardware, no external APIs.
+AI Engineer & Integrator. I design and build applied AI — voice, RAG, edge — and take it to a working version under real constraints: unreachable APIs, tight resources, closed networks.
+
+Five public repositories, 333 tests, CI on every push. Every number below can be re-run from the code.
 
 ## Projects
 
@@ -17,7 +19,7 @@ service returns a fixed refusal instead of inventing an answer. PII is masked be
 call, refunds and tickets go through human approval, every answer has a Langfuse trace.
 Demo stand with 12 documents and 3 roles: 25/25 acceptance questions, 0 cross-role leaks; a
 160-question Golden Set checks retrieval and refusals and passes 157, with the three misses
-listed in the report. 237 tests, CI on every push. MIT.
+listed in the report. 253 tests, CI on every push. MIT.
 
 ### [DevPulse](https://github.com/MATUR74/devpulse) — engineering productivity dashboard
 
