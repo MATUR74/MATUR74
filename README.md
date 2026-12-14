@@ -29,9 +29,8 @@ React · Cloudflare Workers · D1 · GitHub and GitVerse webhooks · LLM + Compo
 
 Collects events from two platforms through signed webhooks, writes summaries and shows where work
 stalls. If Composio is unavailable, a fallback path takes over and the dashboard keeps working.
-Public OpenAPI/Swagger spec, data behind a key; 23 unit tests, CI on every push.
-
-[Live API](https://devpulse-api.cryonics-fx.workers.dev/api/docs)
+Public OpenAPI/Swagger spec, data behind a key; 23 unit tests, CI on every push. The API is
+deployed and answering — the endpoint and the Swagger screen are in the repository.
 
 ### [Voice assistant](https://github.com/MATUR74/ai-chrome-assistant) — Chrome MV3 + FastAPI
 

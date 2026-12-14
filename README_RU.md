@@ -32,8 +32,7 @@ React · Cloudflare Workers · D1 · вебхуки GitHub и GitVerse · LLM + 
 Собирает события из двух платформ по подписанным вебхукам, пишет сводки и показывает, где работа
 стоит. Если Composio недоступен, срабатывает резервный путь — дашборд продолжает работать.
 Публичная схема OpenAPI/Swagger, данные — по ключу; 23 юнит-теста, CI на каждый пуш.
-
-[Живой API](https://devpulse-api.cryonics-fx.workers.dev/api/docs)
+API развёрнут и отвечает — адрес и экран Swagger в репозитории.
 
 ### [Голосовой ассистент](https://github.com/MATUR74/ai-chrome-assistant) — Chrome MV3 + FastAPI
 
