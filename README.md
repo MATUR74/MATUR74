@@ -1,6 +1,6 @@
 **English** | [Русский](README_RU.md)
 
-# Vad R
+# Vad Rafikov
 
 AI Engineer & Integrator. I design and build applied AI — voice, RAG, edge — and take it to a working version under real constraints: unreachable APIs, tight resources, closed networks.
 
